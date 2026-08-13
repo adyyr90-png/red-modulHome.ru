@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MODUL HOME — модульные дома от 1 млн ₽</title>
+<meta name="description" content="Современные модульные дома под ключ от 1 000 000 ₽ до 30 000 000 ₽. Проектирование, производство, доставка и монтаж.">
+<style>
+:root{--bg:#f4f1eb;--ink:#161714;--muted:#77766f;--line:#dedbd3;--accent:#a47746;--dark:#191b18;--white:#fff;--r:22px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,Arial,sans-serif}
+a{text-decoration:none;color:inherit}button,input,select,textarea{font:inherit}.wrap{width:min(1180px,calc(100% - 36px));margin:auto}
+header{position:absolute;z-index:20;top:0;left:0;right:0;color:#fff}.nav{height:82px;display:flex;align-items:center;justify-content:space-between}.logo{font-weight:900;letter-spacing:.12em}.navlinks{display:flex;gap:27px;font-size:14px}.navlinks a{opacity:.88}.tel{font-weight:800}
+.hero{min-height:760px;color:#fff;display:flex;align-items:center;position:relative;background:linear-gradient(90deg,rgba(8,10,8,.77),rgba(8,10,8,.18)),url("4-scaled.jpg") center/cover}
+.hero:after{content:"";position:absolute;inset:auto 0 0;height:180px;background:linear-gradient(transparent,var(--bg));pointer-events:none}
+.hero-in{position:relative;z-index:2;padding-top:65px}.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:11px;font-weight:800;color:var(--accent);margin-bottom:13px}.hero .eyebrow{color:#e3c9a7}
+h1{font-size:clamp(45px,7vw,84px);line-height:.94;letter-spacing:-.055em;max-width:900px;margin:0 0 25px}.hero p{font-size:19px;line-height:1.5;max-width:650px;color:#eee;margin:0 0 31px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{border:0;border-radius:999px;padding:15px 23px;background:var(--accent);color:#fff;font-weight:800;cursor:pointer;display:inline-flex;justify-content:center;align-items:center}.btn.light{background:#fff;color:var(--ink)}.btn.dark{background:var(--dark)}
+.hero-bottom{display:flex;gap:48px;margin-top:48px}.hero-bottom b{display:block;font-size:25px}.hero-bottom span{font-size:12px;color:#ddd}
+section{padding:88px 0}.head{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:38px}.head p{max-width:480px;color:var(--muted);margin:0}.head h2{margin:0;font-size:clamp(34px,5vw,58px);line-height:1;letter-spacing:-.045em}
+.models{display:grid;grid-template-columns:1.2fr .8fr;gap:18px}.model{position:relative;overflow:hidden;border-radius:var(--r);min-height:410px;background:#ddd;color:#fff}.model.small{min-height:300px}.model img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}.model:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 35%,rgba(0,0,0,.75))}.model-info{position:absolute;z-index:2;left:28px;right:28px;bottom:25px}.model-info h3{font-size:29px;margin:0 0 5px}.model-info p{margin:0 0 15px;color:#eee}.price{font-size:20px;font-weight:900}.stack{display:grid;gap:18px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}.card{background:#fff;padding:30px;min-height:220px}.n{color:var(--accent);font-weight:900;font-size:12px}.card h3{font-size:21px;margin:50px 0 10px}.card p{color:var(--muted);font-size:14px;margin:0}
+.dark-section{background:var(--dark);color:#fff}.dark-section .head p{color:#aeb0aa}.dark-section .eyebrow{color:#c9a577}.dark-section .cards{background:#383a36;border-color:#383a36}.dark-section .card{background:var(--dark)}.dark-section .card p{color:#aeb0aa}
+.story{display:grid;grid-template-columns:.9fr 1.1fr;gap:55px;align-items:center}.story-img{min-height:540px;border-radius:var(--r);overflow:hidden}.story-img img{width:100%;height:100%;object-fit:cover}.story h2{font-size:clamp(35px,5vw,60px);line-height:.98;letter-spacing:-.045em;margin:0}.story p{color:var(--muted);font-size:17px;line-height:1.7}.points{display:grid;gap:13px;margin:25px 0 30px}.points div{border-top:1px solid var(--line);padding-top:13px;font-weight:700}
+.pricing{background:#e8e2d7}.price-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px}.price-card{background:#fff;border-radius:var(--r);padding:30px}.price-card.featured{background:var(--dark);color:#fff}.price-card h3{font-size:24px;margin:0}.big{font-size:42px;font-weight:900;letter-spacing:-.04em;margin:22px 0 8px}.price-card p{color:var(--muted);font-size:14px}.featured p{color:#b9bbb4}.price-card ul{padding:0;margin:22px 0 28px}.price-card li{list-style:none;margin:10px 0;color:var(--muted);font-size:14px}.featured li{color:#d1d2cc}.price-card li:before{content:"✓";color:var(--accent);font-weight:900;margin-right:9px}
+.process{display:grid;grid-template-columns:repeat(6,1fr);gap:16px}.step{border-top:2px solid var(--ink);padding-top:16px}.step strong{font-size:12px;color:var(--accent)}.step h3{margin:18px 0 8px}.step p{font-size:13px;color:var(--muted)}
+.form-wrap{display:grid;grid-template-columns:1fr .8fr;gap:18px}.contact-copy{background:var(--dark);color:#fff;border-radius:var(--r);padding:45px}.contact-copy h2{font-size:clamp(38px,5vw,62px);line-height:.98;letter-spacing:-.045em;margin:0 0 20px}.contact-copy p{color:#bfc0bb;line-height:1.6}.contact-form{background:#fff;border-radius:var(--r);padding:35px}label{display:block;font-size:12px;font-weight:800;margin:0 0 7px}input,select,textarea{width:100%;padding:14px;border:1px solid var(--line);border-radius:11px;margin-bottom:13px;background:#fff;color:var(--ink)}.contact-form .btn{width:100%}.fine{font-size:10px;color:#999;margin-top:10px}
+footer{background:#11130f;color:#9d9e98;padding:35px 0}.foot{display:flex;justify-content:space-between;gap:20px}.foot b{color:#fff}.foot small{display:block;margin-top:7px}
+@media(max-width:900px){.navlinks{display:none}.models,.story,.form-wrap{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}.price-grid{grid-template-columns:1fr}.process{grid-template-columns:1fr 1fr}.story-img{min-height:420px}}
+@media(max-width:600px){.wrap{width:calc(100% - 28px)}section{padding:65px 0}.hero{min-height:700px}.hero-bottom{gap:20px}.hero-bottom b{font-size:20px}.cards{grid-template-columns:1fr}.process{grid-template-columns:1fr}.head{display:block}.head p{margin-top:15px}.foot{display:block}.foot>div{margin-bottom:12px}.contact-copy,.contact-form{padding:28px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="logo" href="#">MODUL HOME</a>
+  <nav class="navlinks"><a href="#models">Проекты</a><a href="#why">Преимущества</a><a href="#prices">Цены</a><a href="#process">Этапы</a><a href="#contacts">Контакты</a></nav>
+  <a class="tel" href="tel:+79990000000">+7 999 000-00-00</a>
+</div></header>
+
+<main>
+<section class="hero">
+ <div class="wrap hero-in">
+  <div class="eyebrow">Модульные дома под ключ</div>
+  <h1>Современный дом.<br>Без долгой стройки.</h1>
+  <p>Проектируем, комплектуем и устанавливаем модульные дома для дачи, загородной жизни и постоянного проживания.</p>
+  <div class="actions"><a class="btn light" href="#models">Смотреть проекты</a><a class="btn" href="#contacts">Рассчитать дом</a></div>
+  <div class="hero-bottom"><div><b>от 1 млн ₽</b><span>базовые решения</span></div><div><b>до 30 млн ₽</b><span>индивидуальные проекты</span></div><div><b>под ключ</b><span>доставка и монтаж</span></div></div>
+ </div>
+</section>
+
+<section id="models"><div class="wrap">
+ <div class="head"><div><div class="eyebrow">Каталог</div><h2>Дома, которые<br>можно купить</h2></div><p>Ниже — примеры форматов. Итоговая цена рассчитывается после выбора площади, комплектации, инженерии, доставки и монтажа.</p></div>
+ <div class="models">
+  <article class="model"><img src="4-scaled.jpg" alt="Модульный дом"><div class="model-info"><h3>Family 70</h3><p>Просторный дом для семьи и круглогодичного проживания</p><span class="price">от 3,5 млн ₽</span></div></article>
+  <div class="stack">
+   <article class="model small"><img src="efimanatol_fill_the_.jpg" alt="Компактный модульный дом"><div class="model-info"><h3>Start 40</h3><p>Компактный дом для отдыха</p><span class="price">от 1 млн ₽</span></div></article>
+   <article class="model small"><img src="C4169D60874C42C78F0CEB91A6BDA07F.jpeg" alt="Премиальный модульный дом"><div class="model-info"><h3>Premium 100+</h3><p>Индивидуальный проект</p><span class="price">до 30 млн ₽</span></div></article>
+  </div>
+ </div>
+</div></section>
+
+<section id="why" class="dark-section"><div class="wrap">
+ <div class="head"><div><div class="eyebrow">Почему модульный</div><h2>Меньше стройки.<br>Больше результата.</h2></div><p>Формируем понятную смету и заранее согласовываем комплектацию. Никаких обещаний, которые нельзя подтвердить.</p></div>
+ <div class="cards">
+  <div class="card"><span class="n">01</span><h3>Готовый результат</h3><p>Большая часть работ выполняется в производственных условиях, а на участке остаётся монтаж.</p></div>
+  <div class="card"><span class="n">02</span><h3>Под ваш бюджет</h3><p>От компактного решения за 1 млн ₽ до индивидуального дома стоимостью до 30 млн ₽.</p></div>
+  <div class="card"><span class="n">03</span><h3>Индивидуальность</h3><p>Планировка, фасад, окна, отделка и инженерия подбираются под задачу клиента.</p></div>
+  <div class="card"><span class="n">04</span><h3>Один контакт</h3><p>Помогаем пройти путь от выбора модели до доставки и установки на участке.</p></div>
+ </div>
+</div></section>
+
+<section><div class="wrap story">
+ <div class="story-img"><img src="C4169D60874C42C78F0CEB91A6BDA07F.jpeg" alt="Модульный дом в лесу"></div>
+ <div><div class="eyebrow">О проекте</div><h2>Мне 26. И я строю бизнес вокруг нормального сервиса.</h2>
+ <p>Я хочу сделать покупку модульного дома понятной: показать реальные варианты, честно объяснить, из чего складывается цена, и помочь выбрать решение без давления.</p>
+ <div class="points"><div>Без сложных слов — только характеристики и стоимость</div><div>Фото реальных моделей и комплектаций</div><div>Подбор дома под участок и бюджет</div><div>Связь напрямую со мной или менеджером</div></div>
+ <a class="btn dark" href="#contacts">Обсудить мой дом</a></div>
+ </div>
+</div></section>
+
+<section id="prices" class="pricing"><div class="wrap">
+ <div class="head"><div><div class="eyebrow">Прайс</div><h2>От 1 до 30 млн ₽</h2></div><p>Цены на сайте — стартовые ориентиры. Перед договором фиксируем состав комплектации и итоговую стоимость.</p></div>
+ <div class="price-grid">
+  <article class="price-card"><h3>Start</h3><div class="big">от 1 млн ₽</div><p>Для дачи, отдыха и небольшого участка.</p><ul><li>35–55 м²</li><li>1–2 спальни</li><li>Современная отделка</li><li>Базовая инженерия</li></ul><a class="btn dark" href="#contacts">Получить расчёт</a></article>
+  <article class="price-card featured"><h3>Family</h3><div class="big">от 3,5 млн ₽</div><p>Для семьи и круглогодичного проживания.</p><ul><li>70–120 м²</li><li>2–3 спальни</li><li>Расширенная инженерия</li><li>Индивидуальные опции</li></ul><a class="btn light" href="#contacts">Получить расчёт</a></article>
+  <article class="price-card"><h3>Premium</h3><div class="big">до 30 млн ₽</div><p>Большой индивидуальный дом.</p><ul><li>100–250+ м²</li><li>Авторская планировка</li><li>Премиальная отделка</li><li>Полная индивидуализация</li></ul><a class="btn dark" href="#contacts">Обсудить проект</a></article>
+ </div>
+</div></section>
+
+<section id="process"><div class="wrap">
+ <div class="head"><div><div class="eyebrow">Как работаем</div><h2>6 шагов до дома</h2></div></div>
+ <div class="process">
+  <div class="step"><strong>01</strong><h3>Заявка</h3><p>Узнаём ваш бюджет, площадь и назначение дома.</p></div>
+  <div class="step"><strong>02</strong><h3>Подбор</h3><p>Предлагаем модели и варианты планировки.</p></div>
+  <div class="step"><strong>03</strong><h3>Расчёт</h3><p>Считаем комплектацию, доставку и монтаж.</p></div>
+  <div class="step"><strong>04</strong><h3>Договор</h3><p>Фиксируем выбранное решение и условия.</p></div>
+  <div class="step"><strong>05</strong><h3>Производство</h3><p>Изготавливаем и комплектуем модули.</p></div>
+  <div class="step"><strong>06</strong><h3>Монтаж</h3><p>Доставляем на участок и устанавливаем.</p></div>
+ </div>
+</div></section>
+
+<section id="contacts"><div class="wrap form-wrap">
+ <div class="contact-copy"><div class="eyebrow">Получить расчёт</div><h2>Расскажите, какой дом хотите.</h2><p>Оставьте телефон. Я свяжусь с вами, уточню параметры участка и подготовлю предварительный вариант по бюджету.</p><p><b>От 1 млн ₽ до 30 млн ₽.</b><br>Дача · ПМЖ · гостевой дом · премиальный проект</p></div>
+ <form class="contact-form" onsubmit="sendLead(event)">
+  <label>Имя</label><input id="name" required placeholder="Как к вам обращаться?">
+  <label>Телефон</label><input id="phone" required placeholder="+7 ___ ___-__-__">
+  <label>Бюджет</label><select id="budget"><option>Не определился</option><option>1–3 млн ₽</option><option>3–7 млн ₽</option><option>7–15 млн ₽</option><option>15–30 млн ₽</option></select>
+  <label>Что планируете?</label><textarea id="message" rows="4" placeholder="Площадь, участок, количество комнат, пожелания"></textarea>
+  <button class="btn" type="submit">Получить расчёт</button>
+  <div class="fine">Форма демонстрационная. Перед запуском подключите Telegram, WhatsApp, email или CRM.</div>
+ </form>
+</div></section>
+</main>
+
+<footer><div class="wrap foot"><div><b>MODUL HOME</b><small>Модульные дома под ключ</small></div><div>© 2026</div><div><b>+7 999 000-00-00</b><small>info@modul-home.ru</small></div></div></footer>
+<script>
+function sendLead(e){
+ e.preventDefault();
+ const n=document.getElementById('name').value;
+ alert('Спасибо, '+n+'! Форма работает в демонстрационном режиме. Для реальных заявок подключите Telegram/CRM.');
+}
+</script>
+</body>
+</html>
